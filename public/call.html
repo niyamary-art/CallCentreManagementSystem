@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Call Module</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Call Centre Management System</h1>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="agent.html">Agent</a>
+  <a href="customer.html">Customer</a>
+  <a href="call.html" class="active">Call</a>
+  <a href="ticket.html">Ticket</a>
+  <a href="calllog.html">Call Log</a>
+</nav>
+
+<div class="container">
+  <h2>Add Call</h2>
+
+  <form id="callForm">
+    <input type="text" placeholder="Agent_ID" id="agentId" required>
+    <input type="text" placeholder="Customer_ID" id="customerId" required>
+    <input type="datetime-local" id="startTime" required>
+    <input type="datetime-local" id="endTime" required>
+    <input type="text" placeholder="Status" id="status" required>
+    <input type="text" placeholder="CallType" id="callType" required>
+    <button type="submit">Add Call</button>
+  </form>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Call_ID</th>
+        <th>Agent_ID</th>
+        <th>Customer_ID</th>
+        <th>Start</th>
+        <th>End</th>
+        <th>Status</th>
+        <th>CallType</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="callTable"></tbody>
+  </table>
+
+</div>
+
+<script src="script.js"></script>
+<script>
+loadCalls();
+</script>
+
+</body>
+</html>

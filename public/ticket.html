@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Ticket Module</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Call Centre Management System</h1>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="agent.html">Agent</a>
+  <a href="customer.html">Customer</a>
+  <a href="call.html">Call</a>
+  <a href="ticket.html" class="active">Ticket</a>
+  <a href="calllog.html">Call Log</a>
+</nav>
+
+<div class="container">
+  <h2>Add Ticket</h2>
+
+  <form id="ticketForm">
+    <input type="text" placeholder="Agent_ID" id="agentId" required>
+    <input type="text" placeholder="Customer_ID" id="customerId" required>
+    <input type="text" placeholder="IssueDesc" id="issueDesc" required>
+    <input type="text" placeholder="Priority" id="priority" required>
+    <input type="text" placeholder="Status" id="status" required>
+    <input type="date" id="createdDate" required>
+    <button type="submit">Add Ticket</button>
+  </form>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Ticket_ID</th>
+        <th>Agent_ID</th>
+        <th>Customer_ID</th>
+        <th>IssueDesc</th>
+        <th>Priority</th>
+        <th>Status</th>
+        <th>CreatedDate</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="ticketTable"></tbody>
+  </table>
+
+</div>
+
+<script src="script.js"></script>
+<script>
+loadTickets();
+</script>
+
+</body>
+</html>

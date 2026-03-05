@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Agent Module</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Call Centre Management System</h1>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="agent.html" class="active">Agent</a>
+  <a href="customer.html">Customer</a>
+  <a href="call.html">Call</a>
+  <a href="ticket.html">Ticket</a>
+  <a href="calllog.html">Call Log</a>
+</nav>
+
+<div class="container">
+  <h2>Add Agent</h2>
+
+  <form id="agentForm">
+    <input type="text" placeholder="Name" id="name" required>
+    <input type="email" placeholder="Email" id="email" required>
+    <input type="text" placeholder="PhoneExtension" id="phoneExtension" required>
+    <input type="text" placeholder="SkillLevel" id="skillLevel" required>
+    <input type="text" placeholder="Shift" id="shift" required>
+    <button type="submit">Add Agent</button>
+  </form>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Agent_ID</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>PhoneExtension</th>
+        <th>SkillLevel</th>
+        <th>Shift</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="agentTable"></tbody>
+  </table>
+
+</div>
+
+<script src="script.js"></script>
+<script>
+loadAgents();
+</script>
+
+</body>
+</html>

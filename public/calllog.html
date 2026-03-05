@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Call Log Module</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Call Centre Management System</h1>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="agent.html">Agent</a>
+  <a href="customer.html">Customer</a>
+  <a href="call.html">Call</a>
+  <a href="ticket.html">Ticket</a>
+  <a href="calllog.html" class="active">Call Log</a>
+</nav>
+
+<div class="container">
+  <h2>Add Call Log</h2>
+
+  <form id="callLogForm">
+    <input type="text" placeholder="Call_ID" id="callId" required>
+    <input type="datetime-local" id="logTime" required>
+    <input type="text" placeholder="Notes" id="notes" required>
+    <button type="submit">Add Call Log</button>
+  </form>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Log_ID</th>
+        <th>Call_ID</th>
+        <th>LogTime</th>
+        <th>Notes</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="callLogTable"></tbody>
+  </table>
+
+</div>
+
+<script src="script.js"></script>
+<script>
+loadCallLogs();
+</script>
+
+</body>
+</html>
